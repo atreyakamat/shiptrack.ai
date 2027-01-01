@@ -36,7 +36,7 @@ The easiest way to run ShipTrack AI in a production-like environment is via Dock
 
 **1. Clone the repository:**
 ```bash
-git clone <repository_url>
+git clone https://github.com/atreyakamat/shiptrack.ai.git
 cd shiptrack.ai
 ```
 
